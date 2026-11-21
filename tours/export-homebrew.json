@@ -1,0 +1,93 @@
+{
+  "namespace": "essence20-homebrew-starter",
+  "id": "exportHomebrew",
+  "title": "E20Homebrew.Tours.ExportHomebrew.Title",
+  "description": "E20Homebrew.Tours.ExportHomebrew.Description",
+  "display": true,
+  "restricted": true,
+  "canBeResumed": true,
+  "steps": [
+    {
+      "id": "intro",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Intro.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Intro.Content"
+    },
+    {
+      "id": "button",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Button.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Button.Content",
+      "app": "settings",
+      "tab": "essence20-homebrew-starter",
+      "tabGroup": "categories",
+      "selector": "#settings-config button[data-key=\"essence20-homebrew-starter.homebrewExport\"]",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "module",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Module.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Module.Content",
+      "app": "homebrewExport",
+      "selector": "#essence20-homebrew-export fieldset:has([name=\"title\"])",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "packs",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Packs.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Packs.Content",
+      "app": "homebrewExport",
+      "selector": "#essence20-homebrew-export fieldset:has([name=\"bundleAssets\"]) > legend",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "assets",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Assets.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Assets.Content",
+      "app": "homebrewExport",
+      "selector": "#essence20-homebrew-export label:has([name=\"bundleAssets\"])",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "lines",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Lines.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Lines.Content",
+      "app": "homebrewExport",
+      "selector": "#essence20-homebrew-export fieldset:has([name^=\"lines.\"]) > legend",
+      "tooltipDirection": "RIGHT",
+      "optional": true,
+      "timeout": 500
+    },
+    {
+      "id": "houseRules",
+      "title": "E20Homebrew.Tours.ExportHomebrew.HouseRules.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.HouseRules.Content",
+      "app": "homebrewExport",
+      "selector": "#essence20-homebrew-export fieldset:has([name^=\"houseRules.\"]) > legend",
+      "tooltipDirection": "RIGHT",
+      "optional": true,
+      "timeout": 500
+    },
+    {
+      "id": "settings",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Settings.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Settings.Content",
+      "app": "homebrewExport",
+      "selector": "#essence20-homebrew-export fieldset:has([name^=\"settings.\"]) > legend",
+      "tooltipDirection": "RIGHT",
+      "optional": true,
+      "timeout": 500
+    },
+    {
+      "id": "export",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Export.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Export.Content",
+      "app": "homebrewExport",
+      "selector": "#essence20-homebrew-export footer button[type=\"submit\"]",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "outro",
+      "title": "E20Homebrew.Tours.ExportHomebrew.Outro.Title",
+      "content": "E20Homebrew.Tours.ExportHomebrew.Outro.Content"
+    }
+  ]
+}

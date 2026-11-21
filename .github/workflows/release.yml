@@ -58,7 +58,7 @@ jobs:
 
       # Everything Foundry loads. The JSON sources stay in the repo for people who build from git.
       - name: Zip
-        run: zip -r module.zip module.json README.md CHANGELOG.md LICENSE scripts packs -x "packs/_source/*"
+        run: zip -r module.zip module.json README.md CHANGELOG.md LICENSE scripts lang tours packs -x "packs/_source/*"
 
       - name: Attach to the release
         env:
@@ -73,6 +73,6 @@ jobs:
         run: |
           if ! gh release view beta > /dev/null 2>&1; then
             gh release create beta --prerelease --title "Beta channel" \
-              --notes "Install Essence20 Homebrew Starter betas from https://github.com/${{ github.repository }}/releases/download/beta/module.json - Foundry updates you to each new beta. The individual betas are the pre-releases below."
+              --notes "Install Essence20 Homebrew betas from https://github.com/${{ github.repository }}/releases/download/beta/module.json - Foundry updates you to each new beta. The individual betas are the pre-releases below."
           fi
           gh release upload beta module.json --clobber

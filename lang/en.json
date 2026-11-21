@@ -1,0 +1,201 @@
+{
+  "E20Homebrew": {
+    "SystemTooOld": "Essence20 Homebrew needs a newer Essence20 system: its homebrew screens weren't found. Update the system to use Game Lines and Export Homebrew.",
+    "Tours": {
+      "Offer": {
+        "Title": "Essence20 Homebrew",
+        "Content": "Want a quick tour of where everything is? It shows you the examples, the guide and the screens for making your own game line, then you can carry on to the next tour or stop. You can run it again any time from Manage Tours in the Settings sidebar.",
+        "Yes": "Show me",
+        "No": "Not now"
+      },
+      "StartHere": {
+        "Title": "Essence20 Homebrew: Start here",
+        "Description": "Where everything is: the examples, the Homebrew Guide, and the screens for game lines, house rules and exporting your homebrew.",
+        "Intro": {
+          "Title": "Making your own Essence20",
+          "Content": "This module helps you make your own Essence20 content - a whole show the books don't cover, or just a few Perks and Threats - and share it as a module of its own.\nYou build everything in your world, the same way you'd make any item or actor. This tour shows you where to start."
+        },
+        "Folder": {
+          "Title": "The Homebrew folder",
+          "Content": "The module's compendiums are in this folder: Perks, Powers and Spells, Roles and Origins, Gear and Weapons, Zord and Transformer Features, Threats and NPCs, and the Guide.\nThey're examples and a reference. Your own content goes in your world's own compendiums, which Export Homebrew turns into a module."
+        },
+        "Examples": {
+          "Title": "Worked examples",
+          "Content": "Each example shows one thing done properly: a Perk with a rule and a prerequisite, a Power with an Availability, a piece of gear with a Gear Type.\nOpen one and look at its Rules tab and its details, then copy it into your world and change it to make your own."
+        },
+        "GuidePack": {
+          "Title": "The Homebrew Guide",
+          "Content": "Everything this tour skims over is written up in the guide: what goes where, showing up in the Compendium Browser, the Rules tab, prerequisites, house rules and sharing.\nIt's a journal, so you can keep it open while you work."
+        },
+        "Guide": {
+          "Title": "The guide's pages",
+          "Content": "Start with \"Start here\" and \"What goes where\". \"Making it work: the Rules tab\" is the page to come back to when you want an item to change a roll or a Defense.\n\"What not to include\" matters if you share your module: don't copy the rulebooks' text into it."
+        },
+        "Settings": {
+          "Title": "Configure Settings",
+          "Content": "The screens for making homebrew are in Configure Settings, in the Settings sidebar.\nOnly a GM sees them."
+        },
+        "Category": {
+          "Title": "Essence20 Homebrew settings",
+          "Content": "This module's page in Configure Settings. It holds the two homebrew screens."
+        },
+        "Menus": {
+          "Title": "Game Lines and Export Homebrew",
+          "Content": "Game Lines makes a show of your own, built on a book line's rules. Export Homebrew packs your world's homebrew into a module you can install anywhere or send to a friend.\nThe Game Lines and Export Homebrew tours walk through each one."
+        },
+        "HouseRules": {
+          "Title": "House rules",
+          "Content": "House Rules is on the Essence20 page. It changes rules for every character and Threat in the world, with the module's examples ready to switch on.\nThe House Rules tour shows how to make your own."
+        },
+        "Outro": {
+          "Title": "Where to next",
+          "Content": "To make a show of your own, take the Game Lines tour next. For a few house rules, take the House Rules tour. When your content is ready to share, take the Export Homebrew tour.\nAll of them are in Manage Tours, in the Settings sidebar."
+        }
+      },
+      "GameLines": {
+        "Title": "Essence20 Homebrew: Make a game line",
+        "Description": "Make a show of your own on a book line's rules: its name, rules switches, words and look, then make it the world's line and build its content.",
+        "Intro": {
+          "Title": "A game line of your own",
+          "Content": "A game line is a show: M.A.S.K., ThunderCats, something you made up. It plays by the rules of the book line it's built on, with the switches you change.\nThis tour opens the Game Lines screen and goes through a line's settings. Nothing is saved unless you press Save."
+        },
+        "Button": {
+          "Title": "Open Game Lines",
+          "Content": "Game Lines is on this module's page in Configure Settings."
+        },
+        "Window": {
+          "Title": "The Game Lines screen",
+          "Content": "Every game line in this world is listed here, one box each. Lines that come with a module are listed at the bottom; you can't change those here.\nIf the world has no lines yet, the tour has added a blank one for you to look at."
+        },
+        "Name": {
+          "Title": "Its name",
+          "Content": "The name players will see: on Roles, in the world's game line setting, and in the Compendium Browser.\nThe bin deletes the line."
+        },
+        "Family": {
+          "Title": "The book line it's built on",
+          "Content": "Pick the book line whose rules fit the show best. Its Roles, Requisition, Story Points and so on all work the way that line's book says.\nA show with transforming robots fits Transformers; a team of morphing heroes fits Power Rangers; soldiers and vehicles fit G.I. Joe."
+        },
+        "Folder": {
+          "Title": "Its compendium folder",
+          "Content": "Pick the compendium folder that holds this line's content, from this world or a module. Make the folder and its compendiums in the Compendium sidebar first.\nItems in that folder count as the line's, and its Grid Powers and other line picks are offered to the line's characters."
+        },
+        "Rules": {
+          "Title": "Rules switches",
+          "Content": "Open this to change what the line can do: Morph, Spellcasting, Alt Modes on vehicles, the GM's Story Point pool and more. Each one is \"As its book line\" unless you change it.\nHover a switch's name to see what it does."
+        },
+        "Specializations": {
+          "Title": "Extra Specializations",
+          "Content": "Suggest Specializations the show needs, separated by commas, under any skill. The Skill Picker offers them alongside the book line's own."
+        },
+        "Look": {
+          "Title": "Its look",
+          "Content": "A frame, an accent colour, a logo and header art for the line's sheets and chat cards.\nIn a world that mixes lines, each actor shows its own line's look."
+        },
+        "Terms": {
+          "Title": "Its words",
+          "Content": "Rename the book's words to the show's: \"Alt Mode\" to \"Strike Mode\", \"Zord\" to whatever the show calls them. Leave one blank to keep the book's word.\nFor a word not in the list, add a line to the box at the bottom: Book word = Your word."
+        },
+        "Add": {
+          "Title": "Add another line",
+          "Content": "A world can have several lines - one per show, or a crossover."
+        },
+        "Save": {
+          "Title": "Save",
+          "Content": "Save keeps your lines in this world. Close the window without saving and nothing changes.\nThe lines stay in the world even if you turn this module off later."
+        },
+        "WorldLine": {
+          "Title": "Play the world on your line",
+          "Content": "Once a line is saved, pick it here to play the whole world by it. Roles made for the line keep its rules too.\nLeave it on \"Crossover\" for a world that mixes shows."
+        },
+        "Compendiums": {
+          "Title": "Make its compendiums",
+          "Content": "Build the line's Roles, Perks, gear and Threats in compendiums of your own. Make them here, or make the items in the Items sidebar and drag them in.\nThe Homebrew Guide's \"What goes where\" page lists which kind of compendium each type of item belongs in."
+        },
+        "CompendiumFolder": {
+          "Title": "Keep them in a folder",
+          "Content": "Put the line's compendiums in one folder: it's the folder you pick for the line, and the Compendium Browser groups them under its name.\nThe module's own Homebrew folder shows how."
+        },
+        "Outro": {
+          "Title": "Next: share it",
+          "Content": "Make the line, put its content in its folder, and play. When it's ready to share, the Export Homebrew tour shows how to turn it into a module.\nThe guide's \"Making it work: the Rules tab\" page helps when an item needs to change a roll."
+        }
+      },
+      "HouseRules": {
+        "Title": "Essence20 Homebrew: House rules",
+        "Description": "Switch house rules on for every character and Threat in the world, and make your own without code.",
+        "Intro": {
+          "Title": "House rules",
+          "Content": "A house rule changes the rules for everyone in the world: an Edge on every Initiative roll, an extra Perk at level 1.\nThis tour opens the House Rules screen. Nothing changes unless you press Save."
+        },
+        "Button": {
+          "Title": "Open House Rules",
+          "Content": "House Rules is on the Essence20 page of Configure Settings."
+        },
+        "Window": {
+          "Title": "The House Rules screen",
+          "Content": "Every house rule this world knows about is listed here, grouped by where it comes from: the world's own, and each module's.\nRolls list a house rule as a source, so players can see where a modifier came from."
+        },
+        "Examples": {
+          "Title": "The examples",
+          "Content": "This module's examples. Tick one to switch it on for every character and Threat.\nHeroic Initiative, for one, gives every Initiative roll an Edge."
+        },
+        "New": {
+          "Title": "Make your own",
+          "Content": "New House Rule makes one in this world, no code needed: give it a name and the rules it adds, the same rules an item's Rules tab uses.\nWorld house rules can be edited or deleted with the buttons on their row."
+        },
+        "Save": {
+          "Title": "Save",
+          "Content": "Save turns on the rules you ticked and turns off the rest."
+        },
+        "Outro": {
+          "Title": "Sharing them",
+          "Content": "Export Homebrew can ship your world's house rules in your module, so another world just switches them on.\nThe guide's \"House rules\" page covers the code route too, for a rule the Rules tab can't do."
+        }
+      },
+      "ExportHomebrew": {
+        "Title": "Essence20 Homebrew: Export Homebrew",
+        "Description": "Turn your world's compendiums, game lines and house rules into a module zip you can install anywhere or share.",
+        "Intro": {
+          "Title": "Export Homebrew",
+          "Content": "When your content is ready, Export Homebrew turns it into a module: one zip with your compendiums, your game lines and your house rules.\nThis tour goes through the Export Homebrew screen. Nothing is exported unless you press Export."
+        },
+        "Button": {
+          "Title": "Open Export Homebrew",
+          "Content": "Export Homebrew is on this module's page in Configure Settings."
+        },
+        "Module": {
+          "Title": "Your module",
+          "Content": "Its title, id, version and author, and a description for the module list. The id is made from the title if you leave it blank.\nExport a new version of the same module with the same id and a higher version number."
+        },
+        "Packs": {
+          "Title": "Compendiums",
+          "Content": "Every compendium in this world, with its folder and how many entries it holds. Untick any you don't want in the module.\nOnly world compendiums are listed: your content needs to be in one to be exported."
+        },
+        "Assets": {
+          "Title": "Images",
+          "Content": "Leave this ticked to copy the images your content uses into the module, so it looks right in any world."
+        },
+        "Lines": {
+          "Title": "Game lines",
+          "Content": "The world's game lines. Each one ticked goes into the module, so any world with it turned on can pick that line."
+        },
+        "HouseRules": {
+          "Title": "House rules",
+          "Content": "The world's own house rules. Each one ticked goes into the module, off until a GM switches it on."
+        },
+        "Settings": {
+          "Title": "Recommended settings",
+          "Content": "Settings you've changed from their defaults. A GM who turns the module on is asked once whether to use the ticked ones."
+        },
+        "Export": {
+          "Title": "Export",
+          "Content": "Export downloads the zip. Unzip it into your Foundry Data/modules folder, or send it to a friend to do the same, then restart Foundry and turn it on in any Essence20 world.\nTo export again with the same id, delete the old module folder first, or its compendiums keep the old contents."
+        },
+        "Outro": {
+          "Title": "That's it",
+          "Content": "Your homebrew is now a module of its own. It doesn't need this one to work.\nThe guide's \"Sharing it\" page covers putting it on GitHub and what not to include."
+        }
+      }
+    }
+  }
+}

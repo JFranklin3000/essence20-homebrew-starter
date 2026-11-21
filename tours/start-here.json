@@ -1,0 +1,99 @@
+{
+  "namespace": "essence20-homebrew-starter",
+  "id": "startHere",
+  "title": "E20Homebrew.Tours.StartHere.Title",
+  "description": "E20Homebrew.Tours.StartHere.Description",
+  "display": true,
+  "restricted": true,
+  "canBeResumed": true,
+  "suggestedNextTours": [
+    "essence20-homebrew-starter.gameLines",
+    "essence20-homebrew-starter.houseRules",
+    "essence20-homebrew-starter.exportHomebrew"
+  ],
+  "steps": [
+    {
+      "id": "intro",
+      "title": "E20Homebrew.Tours.StartHere.Intro.Title",
+      "content": "E20Homebrew.Tours.StartHere.Intro.Content"
+    },
+    {
+      "id": "folder",
+      "title": "E20Homebrew.Tours.StartHere.Folder.Title",
+      "content": "E20Homebrew.Tours.StartHere.Folder.Content",
+      "homebrewFolder": true,
+      "selector": "#compendium .folder:has([data-pack^=\"essence20-homebrew-starter.\"]) > .folder-header",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "examples",
+      "title": "E20Homebrew.Tours.StartHere.Examples.Title",
+      "content": "E20Homebrew.Tours.StartHere.Examples.Content",
+      "homebrewFolder": true,
+      "selector": "#compendium [data-pack=\"essence20-homebrew-starter.perks\"]",
+      "tooltipDirection": "LEFT",
+      "optional": true
+    },
+    {
+      "id": "guidePack",
+      "title": "E20Homebrew.Tours.StartHere.GuidePack.Title",
+      "content": "E20Homebrew.Tours.StartHere.GuidePack.Content",
+      "homebrewFolder": true,
+      "selector": "#compendium [data-pack=\"essence20-homebrew-starter.guide\"]",
+      "tooltipDirection": "LEFT",
+      "optional": true
+    },
+    {
+      "id": "guide",
+      "title": "E20Homebrew.Tours.StartHere.Guide.Title",
+      "content": "E20Homebrew.Tours.StartHere.Guide.Content",
+      "app": "guide",
+      "selector": "#JournalEntrySheet-Compendium-essence20-homebrew-starter-guide-JournalEntry-4w7I1p9B2xnQZw8K nav.toc",
+      "tooltipDirection": "RIGHT",
+      "optional": true
+    },
+    {
+      "id": "settings",
+      "title": "E20Homebrew.Tours.StartHere.Settings.Title",
+      "content": "E20Homebrew.Tours.StartHere.Settings.Content",
+      "sidebarTab": "settings",
+      "selector": "[data-action=\"openApp\"][data-app=\"configure\"]",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "category",
+      "title": "E20Homebrew.Tours.StartHere.Category.Title",
+      "content": "E20Homebrew.Tours.StartHere.Category.Content",
+      "app": "settings",
+      "tab": "essence20-homebrew-starter",
+      "tabGroup": "categories",
+      "selector": "#settings-config nav [data-tab=\"essence20-homebrew-starter\"]",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "menus",
+      "title": "E20Homebrew.Tours.StartHere.Menus.Title",
+      "content": "E20Homebrew.Tours.StartHere.Menus.Content",
+      "app": "settings",
+      "tab": "essence20-homebrew-starter",
+      "tabGroup": "categories",
+      "selector": "#settings-config section[data-tab=\"essence20-homebrew-starter\"] .form-group:has(button[data-key=\"essence20-homebrew-starter.gameLines\"])",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "houseRules",
+      "title": "E20Homebrew.Tours.StartHere.HouseRules.Title",
+      "content": "E20Homebrew.Tours.StartHere.HouseRules.Content",
+      "app": "settings",
+      "tab": "system",
+      "tabGroup": "categories",
+      "selector": "#settings-config .form-group:has(button[data-key=\"essence20.houseRulesMenu\"])",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "outro",
+      "title": "E20Homebrew.Tours.StartHere.Outro.Title",
+      "content": "E20Homebrew.Tours.StartHere.Outro.Content"
+    }
+  ]
+}

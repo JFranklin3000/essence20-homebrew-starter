@@ -22,8 +22,14 @@ test('the manifest is ready to publish', () => {
 });
 
 test('everything Foundry loads is in the release zip', () => {
-  for (const file of ['module.json', 'README.md', 'LICENSE', 'CHANGELOG.md', 'scripts', 'packs']) {
+  for (const file of ['module.json', 'README.md', 'LICENSE', 'CHANGELOG.md', 'scripts', 'lang', 'tours', 'packs']) {
     assert.ok(zipped.includes(file), `${file} is not in the release zip (${zipped.join(' ')})`);
+    assert.ok(fs.existsSync(path.join(root, file)), `${file} is missing`);
+  }
+});
+
+test('every script and language file the manifest names exists', () => {
+  for (const file of [...manifest.esmodules, ...manifest.languages.map(language => language.path)]) {
     assert.ok(fs.existsSync(path.join(root, file)), `${file} is missing`);
   }
 });

@@ -1,0 +1,140 @@
+{
+  "namespace": "essence20-homebrew-starter",
+  "id": "gameLines",
+  "title": "E20Homebrew.Tours.GameLines.Title",
+  "description": "E20Homebrew.Tours.GameLines.Description",
+  "display": true,
+  "restricted": true,
+  "canBeResumed": true,
+  "suggestedNextTours": [
+    "essence20-homebrew-starter.exportHomebrew"
+  ],
+  "steps": [
+    {
+      "id": "intro",
+      "title": "E20Homebrew.Tours.GameLines.Intro.Title",
+      "content": "E20Homebrew.Tours.GameLines.Intro.Content"
+    },
+    {
+      "id": "button",
+      "title": "E20Homebrew.Tours.GameLines.Button.Title",
+      "content": "E20Homebrew.Tours.GameLines.Button.Content",
+      "app": "settings",
+      "tab": "essence20-homebrew-starter",
+      "tabGroup": "categories",
+      "selector": "#settings-config button[data-key=\"essence20-homebrew-starter.gameLines\"]",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "window",
+      "title": "E20Homebrew.Tours.GameLines.Window.Title",
+      "content": "E20Homebrew.Tours.GameLines.Window.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines > .hint",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "name",
+      "title": "E20Homebrew.Tours.GameLines.Name.Title",
+      "content": "E20Homebrew.Tours.GameLines.Name.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines-line:has(+ [data-action=\"addLine\"]) > .form-group:has(input[name$=\".label\"])",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "family",
+      "title": "E20Homebrew.Tours.GameLines.Family.Title",
+      "content": "E20Homebrew.Tours.GameLines.Family.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines-line:has(+ [data-action=\"addLine\"]) > .form-group:has(select[name$=\".family\"])",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "folder",
+      "title": "E20Homebrew.Tours.GameLines.Folder.Title",
+      "content": "E20Homebrew.Tours.GameLines.Folder.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines-line:has(+ [data-action=\"addLine\"]) > .form-group:has(select[name$=\".packFolder\"])",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "rules",
+      "title": "E20Homebrew.Tours.GameLines.Rules.Title",
+      "content": "E20Homebrew.Tours.GameLines.Rules.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines-line:has(+ [data-action=\"addLine\"]) > .game-lines-rules > summary",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "specializations",
+      "title": "E20Homebrew.Tours.GameLines.Specializations.Title",
+      "content": "E20Homebrew.Tours.GameLines.Specializations.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines-line:has(+ [data-action=\"addLine\"]) > .game-lines-specializations > summary",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "look",
+      "title": "E20Homebrew.Tours.GameLines.Look.Title",
+      "content": "E20Homebrew.Tours.GameLines.Look.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines-line:has(+ [data-action=\"addLine\"]) > .game-lines-look > summary",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "terms",
+      "title": "E20Homebrew.Tours.GameLines.Terms.Title",
+      "content": "E20Homebrew.Tours.GameLines.Terms.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines .game-lines-line:has(+ [data-action=\"addLine\"]) > .game-lines-terms > summary",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "add",
+      "title": "E20Homebrew.Tours.GameLines.Add.Title",
+      "content": "E20Homebrew.Tours.GameLines.Add.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines [data-action=\"addLine\"]",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "save",
+      "title": "E20Homebrew.Tours.GameLines.Save.Title",
+      "content": "E20Homebrew.Tours.GameLines.Save.Content",
+      "app": "gameLines",
+      "selector": "#essence20-game-lines footer button[type=\"submit\"]",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "worldLine",
+      "title": "E20Homebrew.Tours.GameLines.WorldLine.Title",
+      "content": "E20Homebrew.Tours.GameLines.WorldLine.Content",
+      "app": "settings",
+      "tab": "system",
+      "tabGroup": "categories",
+      "selector": "#settings-config .form-group:has([name=\"essence20.gameLine\"])",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "compendiums",
+      "title": "E20Homebrew.Tours.GameLines.Compendiums.Title",
+      "content": "E20Homebrew.Tours.GameLines.Compendiums.Content",
+      "sidebarTab": "compendium",
+      "selector": "#compendium [data-action=\"createEntry\"]",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "compendiumFolder",
+      "title": "E20Homebrew.Tours.GameLines.CompendiumFolder.Title",
+      "content": "E20Homebrew.Tours.GameLines.CompendiumFolder.Content",
+      "sidebarTab": "compendium",
+      "selector": "#compendium [data-action=\"createFolder\"]",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "outro",
+      "title": "E20Homebrew.Tours.GameLines.Outro.Title",
+      "content": "E20Homebrew.Tours.GameLines.Outro.Content"
+    }
+  ]
+}

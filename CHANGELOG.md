@@ -1,25 +1,16 @@
 # Changelog
 
-## Unreleased
+## 2.0.0
 
-- M.A.S.K. (in progress): a "M.A.S.K." compendium folder (Masks, Vehicles, Agents, V.E.N.O.M. Agents, Origins/Perks/
-  Features, Mission Tables, Guide) and a "M.A.S.K." game line on the G.I. Joe rules, declared in `module.json`. Built
-  entirely on the system's Cartoon Kit - masks are power gear (bonded, mask slot), Strike Mode is a vehicle Alt Mode -
-  so the module has no M.A.S.K. scripts or macros.
-- M.A.S.K. agents: six Origins (Stunt Driver, Race Driver, Inventor, Master of Disguise, Hired Gun, Tycoon), each
-  granting its own Origin Perk, and six Mask Agent Perks (Signature Mask, Quick Change, Vehicle Bond, Wheel Gunner,
-  Hardened Mask, Secret Identity). Mask power attacks now carry a `maskPower` roll flag for Signature Mask.
-- M.A.S.K. agent roster: 17 M.A.S.K. NPCs (the agents plus Scott Trakker and T-Bob) and 11 V.E.N.O.M. NPCs (the agents
-  plus a Henchman and a Wheelman), built with the Threat Builder, each wearing their bonded signature mask with their
-  other masks and M.A.S.K. Perks; the guide's new Agent roster page links them with their vehicles.
-- M.A.S.K. campaign pieces: Boulder Hill (the headquarters, with Command Center, Repair Bay, Hidden Hangar and Mask Lab),
-  six V.E.N.O.M. heist tables in a "V.E.N.O.M. Heist" folder and the Course and Hazard tables in a "Racing Season"
-  folder, each with a title and outline for the system's Mission Generator; races run on its Race and Chase Tracker.
-  The guide's Running a campaign page explains both.
-- The Mask Agent Role (G.I. Joe line, levels 1-20): Mask Charge Role Points and nine Role Perks of its own (Mask Surge,
-  Behind the Wheel, Masked Up, Rapid Recharge, Mask Network, Steel Nerves, Evasive Driver, Mask Mastery, Living Legend),
-  plus Signature Mask, Quick Change and the system's Extra Attack at their levels. Its level table is on the guide's
-  Agents page.
+- Now **Essence20 Homebrew** (same id, needs Essence20 6.0.7 or later): it adds the system's **Game Lines** and
+  **Export Homebrew** screens to Configure Settings. Without it the system shows no homebrew screens; lines and house
+  rules made with it stay in the world when it's turned off.
+- Build in your world, then Export Homebrew: the README and the guide's *Start here*, *House rules* and *Sharing it*
+  pages no longer ask you to copy and rename this module.
+- M.A.S.K. moved out to a module of its own.
+- Guided tours for the GM, under Manage Tours: **Start here** (the examples, the guide and where the screens are),
+  **Make a game line**, **House rules** and **Export Homebrew**. Each opens the screens it talks about and saves
+  nothing. A GM is offered *Start here* once per world.
 
 ## 1.1.0
 

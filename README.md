@@ -1,27 +1,35 @@
-# Essence20 Homebrew Starter
+# Essence20 Homebrew
 
-A starting point for your own Essence20 content in Foundry VTT v14.
+Make your own Essence20 content in Foundry VTT v14, and share it.
 
-- **Compendiums already set up**, in a "Homebrew" folder: Perks, Powers and Spells, Roles and Origins, Gear and
-  Weapons, Zord and Transformer Features, Threats and NPCs.
-- **Worked examples** of the fields that matter: a Perk with a rule and a prerequisite, a Power, a piece of gear.
-- **A guide, in Foundry** (the *Homebrew Guide* compendium): making it yours, what goes where, how the Compendium
-  Browser finds your items, the Rules tab, prerequisites, what not to include, and sharing.
+- **Game Lines** (Configure Settings): your own game line - "M.A.S.K.", "Voltron" - on one of the five book lines' rules,
+  with its own switches (Morph, Transform, Alt Modes on Vehicles and Zords, Spells, Grid Power...), its own words
+  ("Lion" for "Zord") and Specializations. Pick it as the world's Game Line and its rules apply to everyone.
+- **Export Homebrew** (Configure Settings): the world's homebrew - lines, house rules, items, actors, tables, journals -
+  as a module zip of its own, ready to install or share.
+- **House rules**: four examples a GM can switch on for every character, plus your own.
+- **Compendiums already set up**, in a "Homebrew" folder, with **worked examples** of the fields that matter: a Perk
+  with a rule and a prerequisite, a Power, a piece of gear.
+- **A guide, in Foundry** (the *Homebrew Guide* compendium): what goes where, how the Compendium Browser finds your
+  items, the Rules tab, prerequisites, house rules, what not to include, and sharing.
+- **Guided tours** (GM only, under **Manage Tours**): *Start here*, *Make a game line*, *House rules* and *Export
+  Homebrew* walk through the screens one step at a time. A GM is offered *Start here* once, the first time the module
+  is on in a world.
 
-## Make it yours
+Without this module the system plays the books: no homebrew screens. Turning it off keeps every line already made -
+they're stored in the world.
 
-This is a template - give your copy its own identity before you fill it, or it will clash with anyone else's:
+## Build in your world, then Export Homebrew
 
-1. Copy this folder in `Data/modules` and rename the copy, e.g. `my-ranger-homebrew` (lower case, numbers, hyphens).
-2. In the copy's `module.json`, set `id` to exactly the new folder name, and change `title`, `description` and
-   `authors`. Delete `url`, `manifest`, `download` and `bugs` (or point them at your own repository) - otherwise
-   Foundry would "update" your copy back to this kit.
-3. Optionally rename the compendium labels (`packs[].label`) and the folder (`packFolders[].name`). To list your books
-   with a game line in the Compendium Browser, name the folder exactly like that line's: `GI Joe`, `My Little Pony`,
-   `Power Rangers`, `Transformers` or `Welcome to Night Vale`.
-4. Turn your module on in a world. Module compendiums are locked: right-click one and choose **Toggle Edit Lock** to
-   edit. Your changes are saved into your module's folder.
-5. Delete the example items, and any compendiums you don't need (from `module.json` and `packs/`).
+1. Turn this module on, and under **Configure Settings → Game Lines** make your line (or skip it, for content on a
+   book line).
+2. Build in the world: Roles, Perks, gear, Threats - ordinary world items and actors - then put them in compendiums of
+   the world's own (Compendium sidebar → Create Compendium), in one compendium folder per line. Export Homebrew
+   exports those compendiums. The examples in the Homebrew compendiums show the fields that matter.
+3. **Configure Settings → Export Homebrew**: pick what goes in, give it a name, and download the zip. It's a module of
+   its own - your line, house rules and compendiums - that installs like any other, with no copy of this one needed.
+
+You don't need to copy or rename this module, and shouldn't edit its compendiums - an update would replace them.
 
 ## Showing up in the Compendium Browser
 
@@ -45,18 +53,9 @@ name. The guide in Foundry has the full table.
 
 The quickest way to make your own needs no code: on the House Rules page, **New House Rule** - name it, then add its
 rules with the same guided editor an item's Rules tab uses (or drop an item on it to copy its rules). Those are kept
-in the world. To ship one in your module instead, copy an entry in `RULE_HOUSE_RULES`, give it a new `id` (keep your module's id in front), a label,
-a hint and its `rules` - the same JSON an item's Rules tab writes. Rolls list the house rule as the source of what it
+in the world. Export Homebrew carries world house rules into your module. To write one in code instead, see `RULE_HOUSE_RULES`:
+an `id`, a label, a hint and its `rules` - the same JSON an item's Rules tab writes. Rolls list the house rule as the source of what it
 changes. The guide in Foundry has a page on it.
-
-## M.A.S.K. (in progress)
-
-A homebrew M.A.S.K. setting rides along in its own **M.A.S.K.** compendium folder: masks, vehicles with a Civilian and a
-Strike Mode, agents and V.E.N.O.M., mission tables and a guide. It's a "M.A.S.K." game line on the G.I. Joe rules,
-declared in `module.json`, and it has no code of its own: masks are the system's power gear, Strike Mode is a vehicle
-Alt Mode, and heists and races run on the system's Mission Generator and Race and Chase Tracker. The *M.A.S.K. Guide*
-compendium explains how masks and vehicles are built, and lists the M.A.S.K. Origins
-and Mask Agent Perks.
 
 ## Your words, not the book's
 
@@ -76,5 +75,5 @@ you publish a GitHub release; a pre-release goes out on a separate beta channel.
 
 ## License
 
-[MIT No Attribution](LICENSE): use it, copy it and change it freely, no credit needed - it's a template. The examples
-and guide were written for this kit.
+[MIT No Attribution](LICENSE): use it, copy it and change it freely, no credit needed. The examples and guide were
+written for this module.

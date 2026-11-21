@@ -1,0 +1,67 @@
+{
+  "namespace": "essence20-homebrew-starter",
+  "id": "houseRules",
+  "title": "E20Homebrew.Tours.HouseRules.Title",
+  "description": "E20Homebrew.Tours.HouseRules.Description",
+  "display": true,
+  "restricted": true,
+  "canBeResumed": true,
+  "suggestedNextTours": [
+    "essence20-homebrew-starter.exportHomebrew"
+  ],
+  "steps": [
+    {
+      "id": "intro",
+      "title": "E20Homebrew.Tours.HouseRules.Intro.Title",
+      "content": "E20Homebrew.Tours.HouseRules.Intro.Content"
+    },
+    {
+      "id": "button",
+      "title": "E20Homebrew.Tours.HouseRules.Button.Title",
+      "content": "E20Homebrew.Tours.HouseRules.Button.Content",
+      "app": "settings",
+      "tab": "system",
+      "tabGroup": "categories",
+      "selector": "#settings-config button[data-key=\"essence20.houseRulesMenu\"]",
+      "tooltipDirection": "LEFT"
+    },
+    {
+      "id": "window",
+      "title": "E20Homebrew.Tours.HouseRules.Window.Title",
+      "content": "E20Homebrew.Tours.HouseRules.Window.Content",
+      "app": "houseRules",
+      "selector": "#essence20-house-rules .house-rules > .hint",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "examples",
+      "title": "E20Homebrew.Tours.HouseRules.Examples.Title",
+      "content": "E20Homebrew.Tours.HouseRules.Examples.Content",
+      "app": "houseRules",
+      "selector": "#essence20-house-rules .house-rules-row:has([data-house-rule=\"essence20-homebrew-starter-heroic-initiative\"])",
+      "tooltipDirection": "RIGHT",
+      "optional": true
+    },
+    {
+      "id": "new",
+      "title": "E20Homebrew.Tours.HouseRules.New.Title",
+      "content": "E20Homebrew.Tours.HouseRules.New.Content",
+      "app": "houseRules",
+      "selector": "#essence20-house-rules [data-action=\"newHouseRule\"]",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "save",
+      "title": "E20Homebrew.Tours.HouseRules.Save.Title",
+      "content": "E20Homebrew.Tours.HouseRules.Save.Content",
+      "app": "houseRules",
+      "selector": "#essence20-house-rules footer button[type=\"submit\"]",
+      "tooltipDirection": "RIGHT"
+    },
+    {
+      "id": "outro",
+      "title": "E20Homebrew.Tours.HouseRules.Outro.Title",
+      "content": "E20Homebrew.Tours.HouseRules.Outro.Content"
+    }
+  ]
+}
