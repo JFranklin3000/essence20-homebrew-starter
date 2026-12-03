@@ -29,7 +29,7 @@
         },
         "Guide": {
           "Title": "The guide's pages",
-          "Content": "Start with \"Start here\" and \"What goes where\". \"Making it work: the Rules tab\" is the page to come back to when you want an item to change a roll or a Defense.\n\"What not to include\" matters if you share your module: don't copy the rulebooks' text into it."
+          "Content": "Start with \"Start here\" and \"What goes where\". \"Making it work: the Rules tab\" is the page to come back to when you want an item to change a roll or a Defense."
         },
         "Settings": {
           "Title": "Configure Settings",
@@ -193,7 +193,7 @@
         },
         "Outro": {
           "Title": "That's it",
-          "Content": "Your homebrew is now a module of its own. It doesn't need this one to work.\nThe guide's \"Sharing it\" page covers putting it on GitHub and what not to include."
+          "Content": "Your homebrew is now a module of its own. It doesn't need this one to work.\nThe guide's \"Sharing it\" page covers putting it on GitHub."
         }
       }
     }

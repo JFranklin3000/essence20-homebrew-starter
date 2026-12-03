@@ -8,6 +8,7 @@
 - Build in your world, then Export Homebrew: the README and the guide's *Start here*, *House rules* and *Sharing it*
   pages no longer ask you to copy and rename this module.
 - M.A.S.K. moved out to a module of its own.
+- The guide's "What not to include" page and the README's matching section are gone.
 - Guided tours for the GM, under Manage Tours: **Start here** (the examples, the guide and where the screens are),
   **Make a game line**, **House rules** and **Export Homebrew**. Each opens the screens it talks about and saves
   nothing. A GM is offered *Start here* once per world.
