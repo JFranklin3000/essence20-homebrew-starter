@@ -5,13 +5,15 @@ Make your own Essence20 content in Foundry VTT v14, and share it.
 - **Game Lines** (Configure Settings): your own game line - "M.A.S.K.", "Voltron" - on one of the five book lines' rules,
   with its own switches (Morph, Transform, Alt Modes on Vehicles and Zords, Spells, Grid Power...), its own words
   ("Lion" for "Zord") and Specializations. Pick it as the world's Game Line and its rules apply to everyone.
+  Energy damage reads as its family does (Energy for Power Rangers, Transformers and My Little Pony, Element for
+  G.I. Joe) unless the line's words say otherwise.
 - **Export Homebrew** (Configure Settings): the world's homebrew - lines, house rules, items, actors, tables, journals -
   as a module zip of its own, ready to install or share.
 - **House rules**: four examples a GM can switch on for every character, plus your own.
 - **Compendiums already set up**, in a "Homebrew" folder, with **worked examples** of the fields that matter: a Perk
   with a rule and a prerequisite, a Power, a piece of gear.
 - **A guide, in Foundry** (the *Homebrew Guide* compendium): what goes where, how the Compendium Browser finds your
-  items, the Rules tab, prerequisites, house rules, what not to include, and sharing.
+  items, the Rules tab, prerequisites, house rules, and sharing.
 - **Guided tours** (GM only, under **Manage Tours**): *Start here*, *Make a game line*, *House rules* and *Export
   Homebrew* walk through the screens one step at a time. A GM is offered *Start here* once, the first time the module
   is on in a world.
@@ -30,6 +32,11 @@ they're stored in the world.
    its own - your line, house rules and compendiums - that installs like any other, with no copy of this one needed.
 
 You don't need to copy or rename this module, and shouldn't edit its compendiums - an update would replace them.
+
+**Book Roles in a homebrew world** play by the world's line, not their book's, unless your line is built on the same
+family. A My Little Pony Role in a world on a G.I. Joe-family line gets no Spells tab, for example. To mix in another
+line's Roles, turn the switch they need (Spells, Morph...) on in your line's Rules, or use **Crossover** as the world's
+Game Line so each Role keeps its own book's rules.
 
 ## Showing up in the Compendium Browser
 
@@ -56,12 +63,6 @@ rules with the same guided editor an item's Rules tab uses (or drop an item on i
 in the world. Export Homebrew carries world house rules into your module. To write one in code instead, see `RULE_HOUSE_RULES`:
 an `id`, a label, a hint and its `rules` - the same JSON an item's Rules tab writes. Rolls list the house rule as the source of what it
 changes. The guide in Foundry has a page on it.
-
-## Your words, not the book's
-
-Describe your items in your own words; put the book and page in the item's Source if it's based on one. Don't include
-rulebook text, or official art, logos or stat blocks from the Hasbro lines - fine in a private game, not in something
-you share.
 
 ## For people who keep their content in git
 

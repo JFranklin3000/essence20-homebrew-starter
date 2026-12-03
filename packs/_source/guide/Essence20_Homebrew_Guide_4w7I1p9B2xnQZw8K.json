@@ -243,43 +243,6 @@
       "src": null
     },
     {
-      "_id": "YktefCoTNnAgI4ee",
-      "_key": "!journal.pages!4w7I1p9B2xnQZw8K.YktefCoTNnAgI4ee",
-      "name": "What not to include",
-      "type": "text",
-      "title": {
-        "show": true,
-        "level": 1
-      },
-      "text": {
-        "format": 1,
-        "content": "<h2>Your words, not the book's</h2>\n<ul>\n<li><strong>Don't paste rulebook text</strong> into descriptions. Describe what your item does in your own words, and put the book and page in its Source if it's based on one.</li>\n<li><strong>Don't include official art, logos or stat blocks</strong> from the Hasbro lines. They belong to Hasbro and are licensed to Renegade, not to us - fine for a private game, not for something you share.</li>\n<li>Your own creations, your own descriptions and your own art (or art you have the rights to) are yours to share.</li>\n</ul>"
-      },
-      "sort": 600000,
-      "ownership": {
-        "default": -1
-      },
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "essence20",
-        "systemVersion": "6.0.5",
-        "createdTime": 1791849600000,
-        "modifiedTime": 1791849600000,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null
-      },
-      "category": null,
-      "system": {},
-      "image": {},
-      "video": {
-        "controls": true,
-        "volume": 0.5
-      },
-      "src": null
-    },
-    {
       "_id": "m01AC7vx0pzYweUb",
       "_key": "!journal.pages!4w7I1p9B2xnQZw8K.m01AC7vx0pzYweUb",
       "name": "Sharing it",
