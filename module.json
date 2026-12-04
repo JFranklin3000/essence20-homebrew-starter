@@ -2,7 +2,7 @@
   "id": "essence20-homebrew-starter",
   "title": "Essence20 Homebrew",
   "description": "<p>Make your own Essence20 content and share it. Adds the Game Lines and Export Homebrew screens to Configure Settings: define your own game line on a book line's rules - Morph, Transform, Alt Modes on Vehicles, your own words - then build its Roles, Perks, gear and Threats in your world and Export Homebrew turns them into a module of their own. Also: example house rules a GM can switch on for every character, worked example items, and a guide - in Foundry - to making items that show up properly in the Compendium Browser and work through the Rules tab.</p>",
-  "version": "2.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "talinthalas"
