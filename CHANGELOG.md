@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0
+## 1.0.1
 
 - Now **Essence20 Homebrew** (same id, needs Essence20 6.0.7 or later): it adds the system's **Game Lines** and
   **Export Homebrew** screens to Configure Settings. Without it the system shows no homebrew screens; lines and house
@@ -12,9 +12,6 @@
 - Guided tours for the GM, under Manage Tours: **Start here** (the examples, the guide and where the screens are),
   **Make a game line**, **House rules** and **Export Homebrew**. Each opens the screens it talks about and saves
   nothing. A GM is offered *Start here* once per world.
-
-## 1.1.0
-
 - House rules (needs Essence20 6.0.7 or later): four examples the GM can switch on under Configure Settings → House
   Rules - Heroic Initiative, Everyone Knows Initiative, Extra General Perk (one more General Perk at level 1) and Extra
   Edges and Snags Count - in `scripts/house-rules.mjs`, ready to copy.
